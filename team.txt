@@ -1,0 +1,4 @@
+Three fictional developers, with just a word in describing each person's speciality.
+Elena Rostova Cryptography
+Dante Reyes Robotics
+Mateo Silva Databases
